@@ -1,1 +1,1 @@
-Welcome to the yt-thumb-viewer wiki!
+Welcome to the YouTube Thumbnail Viewer wiki!
