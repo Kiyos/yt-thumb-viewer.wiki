@@ -1,5 +1,5 @@
 * Check the validity of the link
-    * Does the video actually exist?
+  * Does the video actually exist?
 * Show URL processing progress
 * Get rid of direct onclick() calls from HTML while avoiding Chinese-style coding (possibly using JQuery)
 * Create only one set of dynamic controls (one image and one text field with buttons) and switch its contents when user switches tabs (see Bootstrap Tab JS)
